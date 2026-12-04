@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fffaf0">
+    <title>What's For Dinner | Classic Beef Burger</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar navbar-expand" aria-label="Main navigation ">
+            <div class="container app-container pb-3">
+                <a class="brand d-flex align-items-center text-decoration-none" href="#" aria-label="What's For Dinner home">
+                    <span class="brand-mark"><i class="fa-solid fa-utensils" aria-hidden="true"></i></span>
+                    <span class="brand-copy">
+                        <strong>What's For Dinner</strong>
+                        <small>Your daily meal inspiration</small>
+                    </span>
+                </a>
+                <div class="header-actions d-flex align-items-center">
+                    <button class="icon-button" type="button" aria-label="Saved recipes"><i class="fa-solid fa-bookmark"></i></button>
+                    <button class="icon-button" type="button" aria-label="Recently viewed"><i class="fa-solid fa-clock-rotate-left"></i></button>
+                    <button class="icon-button" type="button" aria-label="Settings"><i class="fa-solid fa-gear"></i></button>
+                    <button class="avatar-button" type="button" aria-label="Your profile">
+                        <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=80&h=80&q=80" alt="">
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <article id="recipe-card" class="recipe-card container-fluid p-0">
+            <div class="row g-0 h-100">
+                <section class="col-md-5 recipe-visual" aria-label="Recipe photo and preparation times">
+                    <img class="recipe-photo" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1000&q=85" alt="Classic beef burger with cheese, lettuce, tomato, and pickles">
+                    <div class="rating-pill"><i class="fa-solid fa-star" aria-hidden="true"></i><strong>4.6</strong><span>(421 reviews)</span></div>
+                    <div class="quick-facts">
+                        <div class="fact">
+                            <i class="fa-solid fa-clock" aria-hidden="true"></i>
+                            <span>Prep Time</span>
+                            <strong>15 min</strong>
+                        </div>
+                        <div class="fact">
+                            <i class="fa-solid fa-fire-burner" aria-hidden="true"></i>
+                            <span>Cook Time</span>
+                            <strong>20 min</strong>
+                        </div>
+                        <div class="fact">
+                            <i class="fa-solid fa-users" aria-hidden="true"></i>
+                            <span>Servings</span>
+                            <strong>4 people</strong>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="col-md-7 recipe-details">
+                    <div class="recipe-heading">
+                        <div>
+                            <div class="recipe-tags">
+                                <span class="tag tag-easy">Easy</span>
+                                <span class="tag tag-cuisine">American</span>
+                            </div>
+                            <h1>Classic Beef Burger</h1>
+                            <p>Juicy homemade burger with all the fixings</p>
+                        </div>
+                        <div id="extended-preparation-time">
+                            
+                        </div>
+                        <div class="recipe-actions">
+                            <button class="action-button" type="button" aria-label="Save recipe"><i class="fa-solid fa-bookmark"></i></button>
+                            <button class="action-button" type="button" aria-label="Share recipe"><i class="fa-solid fa-share-nodes"></i></button>
+                        </div>
+                    </div>
+
+                    <ul class="nav nav-tabs recipe-tabs" id="recipeTabs" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="ingredients-tab" data-bs-toggle="tab" data-bs-target="#ingredients" type="button" role="tab" aria-controls="ingredients" aria-selected="true"><i class="fa-solid fa-list-ul"></i> Ingredients</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="instructions-tab" data-bs-toggle="tab" data-bs-target="#instructions" type="button" role="tab" aria-controls="instructions" aria-selected="false"><i class="fa-solid fa-book-open"></i> Instructions</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="nutrition-tab" data-bs-toggle="tab" data-bs-target="#nutrition" type="button" role="tab" aria-controls="nutrition" aria-selected="false"><i class="fa-solid fa-chart-pie"></i> Nutrition</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="tips-tab" data-bs-toggle="tab" data-bs-target="#tips" type="button" role="tab" aria-controls="tips" aria-selected="false"><i class="fa-solid fa-lightbulb"></i> Chef's Tips</button>
+                        </li>
+                    </ul>
+
+                    <div class="tab-content recipe-tab-content" id="recipeTabContent">
+                        <div class="tab-pane fade show active" id="ingredients" role="tabpanel" aria-labelledby="ingredients-tab" tabindex="0">
+                            <ol class="ingredient-list">
+                                <li>500g ground beef (80/20)</li>
+                                <li>4 burger buns</li>
+                                <li>4 slices cheddar cheese</li>
+                                <li>Lettuce leaves</li>
+                                <li>Tomato slices</li>
+                                <li>Red onion, sliced</li>
+                                <li>Pickles</li>
+                                <li>Burger sauce or condiments</li>
+                            </ol>
+                        </div>
+                        <div class="tab-pane fade" id="instructions" role="tabpanel" aria-labelledby="instructions-tab" tabindex="0">
+                            <ol class="instruction-list">
+                                <li>Divide ground beef into 4 equal portions. Form into patties, making a small indent in the center.</li>
+                                <li>Season patties generously with salt and pepper on both sides.</li>
+                                <li>Heat a grill or skillet over high heat. Cook patties for 4-5 minutes per side for medium.</li>
+                                <li>Add cheese slices in the last minute of cooking and cover to melt.</li>
+                                <li>Toast burger buns lightly on the grill or in a pan.</li>
+                                <li>Spread burger sauce or your favorite condiments on the toasted buns.</li>
+                                <li>Layer lettuce, tomato, onion, pickles, and a cooked patty on each bottom bun.</li>
+                                <li>Top with the other bun half and serve while warm.</li>
+                            </ol>
+                        </div>
+                        <div class="tab-pane fade" id="nutrition" role="tabpanel" aria-labelledby="nutrition-tab" tabindex="0">
+                            <div class="nutrition-grid" aria-label="Nutrition per serving">
+                                <div class="nutrition-item">
+                                    <span class="nutrition-icon nutrition-calories"><i class="fa-solid fa-fire-flame-curved" aria-hidden="true"></i></span>
+                                    <span class="nutrition-label">Calories</span>
+                                    <strong>650 kcal</strong>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span class="nutrition-icon nutrition-protein"><i class="fa-solid fa-dumbbell" aria-hidden="true"></i></span>
+                                    <span class="nutrition-label">Protein</span>
+                                    <strong>38g</strong>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span class="nutrition-icon nutrition-carbs"><i class="fa-solid fa-wheat-awn" aria-hidden="true"></i></span>
+                                    <span class="nutrition-label">Carbohydrates</span>
+                                    <strong>42g</strong>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span class="nutrition-icon nutrition-fat"><i class="fa-solid fa-droplet" aria-hidden="true"></i></span>
+                                    <span class="nutrition-label">Fat</span>
+                                    <strong>35g</strong>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span class="nutrition-icon nutrition-fiber"><i class="fa-solid fa-seedling" aria-hidden="true"></i></span>
+                                    <span class="nutrition-label">Fiber</span>
+                                    <strong>2g</strong>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span class="nutrition-icon nutrition-sodium"><i class="fa-solid fa-cube" aria-hidden="true"></i></span>
+                                    <span class="nutrition-label">Sodium</span>
+                                    <strong>920mg</strong>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="tips" role="tabpanel" aria-labelledby="tips-tab" tabindex="0">
+                            <ul class="tips-list">
+                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Don't press down on burgers while cooking - keeps them juicy</li>
+                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Make indent in center to prevent burger from puffing up</li>
+                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Let patties rest for 2-3 minutes before serving</li>
+                                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Toast buns for better texture and flavor</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="recipe-footer">
+                        <button onclick="changeRecipes()" class="btn another-recipe" type="button"><i class="fa-solid fa-arrows-rotate"></i> Try Another Recipe</button>
+                    </div>
+                </section>
+            </div>
+        </article>
+    </main>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+</html>
